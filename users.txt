@@ -1,0 +1,2 @@
+admin,admin123,Admin User,admin@example.com,admin,Computer Science,Male,2025,AdminContact,9999999999
+Yash,18129,YashBankre,yashbankre,user,LNCT,CS,Male,2027,9875012954,9875012954

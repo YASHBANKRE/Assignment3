@@ -1,0 +1,23 @@
+DBMS:Which key uniquely identifies a record in a table?|Primary Key|Foreign Key|Candidate Key|Super Key|a
+DBMS:What does DDL stand for?|Data Definition Language|Data Deletion Language|Data Derivation Language|Data Design Logic|a
+DBMS:Which of the following is not a DML command?|SELECT|INSERT|DELETE|CREATE|d
+DBMS:Which normal form removes partial dependency?|2NF|3NF|1NF|BCNF|a
+DBMS:What ensures data consistency?|Transaction|Constraint|Index|Key|a
+DBMS:Which type of join returns all rows?|Outer Join|Inner Join|Cross Join|Self Join|a
+DBMS:What is a foreign key?|A key linking two tables|A primary key|A unique key|A redundant key|a
+
+DSA:Which data structure uses FIFO?|Queue|Stack|Array|Tree|a
+DSA:Which data structure uses LIFO?|Stack|Queue|Heap|Linked List|a
+DSA:Which traversal visits Left-Root-Right?|Inorder|Preorder|Postorder|Level Order|a
+DSA:Which sorting algorithm has O(n log n) average time?|Merge Sort|Bubble Sort|Insertion Sort|Selection Sort|a
+DSA:Which algorithm is used for shortest path?|Dijkstra|KMP|Kruskal|Prim|a
+DSA:What is the height of an empty tree?|0|1|-1|Undefined|c
+DSA:Which data structure is used in recursion?|Stack|Queue|Heap|Graph|a
+
+Python:What is the output of 3*'ab'?|ab|abab|ababab|Error|c
+Python:Which keyword defines a function?|func|def|define|lambda|b
+Python:Which of these is immutable?|List|Set|Tuple|Dictionary|c
+Python:What does len('hello') return?|3|4|5|6|c
+Python:Which operator is used for exponentiation?|^|**|*|%|b
+Python:Which loop runs at least once?|while|for|do-while|none|c
+Python:What is the output of bool(0)?|True|False|None|Error|b
